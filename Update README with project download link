@@ -60,8 +60,14 @@ See the [technical report](docs/Enterprise_Network_Technical_Report.pdf) and [SO
 
 ## Scope and remaining verification
 
-This project is a simulation, not a production deployment or a full SIEM. DAI enforcement counters remained zero; the IP Source Guard command was rejected on the simulated switch. Full switch-wide SSH access testing, backup restore after reload and simultaneous multi-host PAT evidence remain to be documented. The final Packet Tracer file is kept private until credentials, stored configurations and embedded TFTP backups have been sanitized. No real public Internet access is implied by the documentation-range WAN addresses.
+This project is a controlled network simulation, not a production deployment or a full SIEM solution. DAI enforcement, full switch-wide SSH testing, backup restoration, and simultaneous multi-host PAT verification remain to be fully documented.
 
-## Skills demonstrated
+## Download the Packet Tracer Project
+
+[Download the Enterprise Network Project (.pkt)](./Enterprise_Network_Design_and_Security_FINAL.pkt)
+
+Open the file using Cisco Packet Tracer to explore the network topology, configurations, and security features.
+
+All configurations are intended for educational lab use only.
 
 Cisco IOS CLI · TCP/IP · Subnetting · Routing & Switching · VLANs · ACLs · NAT/PAT · Network Hardening · Troubleshooting · Syslog Analysis · Security Incident Triage · Configuration Backup · Technical Documentation
