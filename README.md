@@ -1,6 +1,6 @@
 # Enterprise Network Design & Security
 
-**Mohamed Magdy Nawar | Digital Fortress — Network Lab 01**
+**Mohamed Magdy Nawar | Network Lab 01**
 
 A hands-on Cisco Packet Tracer portfolio project combining enterprise routing and switching, network security, centralized logging and SOC-style incident investigation. All activity took place in a controlled simulated lab.
 
